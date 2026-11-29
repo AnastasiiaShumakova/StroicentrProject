@@ -12,7 +12,7 @@ playwright install chromium
 cp .env.example .env
 ```
 
-Заполните `.env` тестовыми данными. Для негативных тестов достаточно адреса сайта, для позитивного и сквозного сценария нужны `AUTH_LOGIN`, `AUTH_PASSWORD`, `ORDER_NAME` и `ORDER_PHONE`.
+`.env` заполнен тестовыми данными. Для негативных тестов достаточно адреса сайта, для позитивного и сквозного сценария нужны `AUTH_LOGIN`, `AUTH_PASSWORD`, `ORDER_NAME` и `ORDER_PHONE`.
 
 ## Запуск
 
@@ -21,5 +21,3 @@ pytest
 pytest --alluredir=allure-results
 allure serve allure-results
 ```
-
-Если сайт использует другой способ входа или меняет названия элементов, локаторы находятся в `ui/auth_page.py` и `ui/catalog_page.py`.
