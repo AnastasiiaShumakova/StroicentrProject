@@ -1,0 +1,20 @@
+[project]
+name = "stroicentr-ui-tests"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "playwright>=1.55.0",
+  "pytest==8.3.4",
+  "allure-pytest==2.13.5",
+  "python-dotenv==1.0.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["autotest"]
+addopts = "-ra --strict-markers"
+log_cli = true
+log_cli_level = "INFO"
+
+[tool.setuptools.packages.find]
+include = ["core*", "ui*", "autotest*"]
+
